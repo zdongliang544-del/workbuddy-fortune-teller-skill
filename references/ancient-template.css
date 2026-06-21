@@ -1,0 +1,136 @@
+/* ============================================
+   古籍风格 CSS — 宣纸+墨色
+   Fortune Teller Skill / Ancient Template
+   ============================================ */
+
+/* --- 宣纸纹理背景 --- */
+.ancient-bg {
+  background-color: #f5f0d8;
+  background-image:
+    /* 宣纸纹理 */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+  font-family: "KaiTi", "STKaiti", "Noto Serif SC", serif;
+  color: #1a1a1a;
+  line-height: 1.8;
+}
+
+/* --- 墨色主标题 --- */
+.ancient-bg h1 {
+  color: #1a1a1a;
+  font-size: 2.2em;
+  font-weight: 900;
+  text-align: center;
+  padding: 40px 20px 10px;
+  letter-spacing: 6px;
+  border-bottom: 2px solid #1a1a1a;
+  margin: 0 40px 30px;
+}
+
+/* --- 印泥红强调 --- */
+.ancient-bg .highlight {
+  color: #c41e1e;
+  font-weight: 700;
+}
+
+/* --- 章节标题（隶书风） --- */
+.ancient-bg h2 {
+  color: #1a1a1a;
+  font-size: 1.4em;
+  font-weight: 700;
+  border-left: 4px solid #c41e1e;
+  padding-left: 14px;
+  margin: 30px 40px 16px;
+  letter-spacing: 2px;
+}
+
+/* --- 内容卡片（仿古书页） --- */
+.ancient-bg .card {
+  background: rgba(255,255,255,0.55);
+  border: 1px solid #d4c5a0;
+  border-radius: 2px;
+  margin: 16px 40px;
+  padding: 20px 28px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.08);
+}
+
+/* --- 表格（墨线） --- */
+.ancient-bg table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.95em;
+}
+.ancient-bg th {
+  background: #1a1a1a;
+  color: #f5f0d8;
+  padding: 8px 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.ancient-bg td {
+  border: 1px solid #d4c5a0;
+  padding: 7px 12px;
+}
+.ancient-bg tr:nth-child(even) td {
+  background: rgba(255,255,255,0.4);
+}
+
+/* --- 庙陷标签 --- */
+.ancient-bg .dignity {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 2px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.ancient-bg .dignity-miao { background: #c41e1e; color: #fff; }
+.ancient-bg .dignity-wang { background: #e8a87c; color: #1a1a1a; }
+.ancient-bg .dignity-de   { background: #f5f0d8; color: #1a1a1a; border: 1px solid #d4c5a0; }
+.ancient-bg .dignity-ping { color: #888; }
+.ancient-bg .dignity-xian { color: #bbb; text-decoration: line-through; }
+
+/* --- 警告框（朱批风） --- */
+.ancient-bg .warn-box {
+  border-left: 4px solid #c41e1e;
+  background: rgba(196,30,30,0.06);
+  padding: 12px 18px;
+  margin: 12px 0;
+  color: #c41e1e;
+}
+
+/* --- 分割线（墨线） --- */
+.ancient-bg hr {
+  border: none;
+  border-top: 1px solid #d4c5a0;
+  margin: 30px 40px;
+}
+
+/* --- 印章装饰（右下角） --- */
+.ancient-bg .seal {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  width: 60px;
+  height: 60px;
+  border: 2px solid #c41e1e;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c41e1e;
+  font-size: 0.7em;
+  transform: rotate(-15deg);
+  opacity: 0.5;
+}
+
+/* ---  Responsive  --- */
+@media (max-width: 600px) {
+  .ancient-bg h1 { font-size: 1.6em; margin: 0 16px 20px; }
+  .ancient-bg h2 { margin: 20px 16px 12px; }
+  .ancient-bg .card { margin: 12px 16px; padding: 14px 16px; }
+  .ancient-bg hr { margin: 20px 16px; }
+}
