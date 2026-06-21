@@ -203,7 +203,7 @@ MIT License —— 自由使用、修改、分发。
 
 ## 作者
 
-**张栋良（Seven）** · 腾讯平台部产品经理 · AI命理爱好者
+**张栋良（Seven）** · 爱好命理的产品经理
 
 - GitHub: [@zdongliang544-del](https://github.com/zdongliang544-del)
 - WorkBuddy: [workbuddy.ai](https://www.workbuddy.ai)
