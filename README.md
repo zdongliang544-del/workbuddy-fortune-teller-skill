@@ -94,7 +94,7 @@ pip install weasyprint
 直接对话，Skill 会自动触发：
 
 ```
-我的宝宝出生于2026年6月9日12:42，女，杭州，帮我排盘并生成报告。
+我的宝宝出生于2025年3月15日08:30，男，北京，帮我排盘并生成报告。
 ```
 
 Skill 会依次完成：
@@ -107,20 +107,21 @@ Skill 会依次完成：
 ### 独立运行（无WorkBuddy）
 
 ```bash
-# 使用报告生成脚本
+# 使用报告生成脚本（示例参数，需替换为实际排盘结果）
 python3 scripts/fortune-report-generator.py \
-  --name "张芮宁" \
-  --gender "女" \
-  --solar "2026年6月9日" \
-  --time "12:42" \
-  --city "杭州" \
-  --bazi "丙午,甲午,甲寅,庚午" \
-  --day_master "甲木" \
-  --wuxing "木:偏旺,火:极旺,金:弱,土:弱,水:缺" \
-  --conclusion "聪明口才好,独立有主见,五行需补水,婚姻宜晚"
+  --name "示例姓名" \
+  --gender "男" \
+  --solar "2025年3月15日" \
+  --time "08:30" \
+  --city "北京" \
+  --bazi "乙巳,己卯,癸未,丙辰" \
+  --day_master "癸水" \
+  --wuxing "木:旺,火:偏旺,土:中和,金:弱,水:偏弱" \
+  --conclusion "聪明稳重,需补金水,学业运佳"
 ```
 
-输出：`张芮宁-fortune-report.html`，用浏览器打开或打印为PDF。
+
+输出：`示例姓名-fortune-report.html`，用浏览器打开或打印为PDF。
 
 ---
 
@@ -129,7 +130,7 @@ python3 scripts/fortune-report-generator.py \
 生成的报告包含以下章节：
 
 ```
-张芮宁 · 命理分析报告
+示例姓名 · 命理分析报告
 ├── 核心结论（各流派共同认定）
 ├── 八字排盘（四柱 + 五行分布）
 ├── 紫薇斗数要点（命宫/身宫/四化）
